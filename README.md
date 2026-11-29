@@ -23,11 +23,9 @@ You can search for legally free copies, previews, or library editions through th
 
 You can buy these books later when you can afford them
 
-<a href="https://www.hubermanlab.com" target="_blank">Go</a>
-
-
-https://youtu.be/wTBSGgbIvsY
-
-https://youtu.be/hlOA8ObQJXo
-
-https://www.hubermanlab.com/topics
+<a href="https://www.hubermanlab.com" target="_blank">https://www.hubermanlab.com</a>
+<a href="https://youtu.be/wTBSGgbIvsY" target="_blank">How Meditation Works & Science-Based Effective Meditations 
+Andrew Huberman
+</a>
+<a href="https://youtu.be/hlOA8ObQJXo" target="_blank">Science-Based Meditation Tools to Improve Your Brain & Health | Dr. Richard Davidson</a>
+<a href="https://www.hubermanlab.com/topics" target="_blank">https://www.hubermanlab.com/topics</a>

@@ -24,3 +24,6 @@ You can search for legally free copies, previews, or library editions through th
 You can buy these books later when you can afford them
 
 https://www.hubermanlab.com/
+https://youtu.be/wTBSGgbIvsY
+https://youtu.be/hlOA8ObQJXo
+https://www.hubermanlab.com/topics

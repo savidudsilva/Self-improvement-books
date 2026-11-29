@@ -4,7 +4,7 @@
 - Open Library — Digital book lending and reading.
 - Standard Ebooks — High-quality free ebooks, mostly public-domain classics.
 - PDF Drive — Searchable book collection; check copyright and download safety.
-🔥 Recommended self-improvement books
+  Recommended self-improvement books
 Book	Main lesson
 Atomic Habits – James Clear	Building habits and changing behaviour
 The 48 Laws of Power – Robert Greene	Power, strategy and social dynamics
@@ -20,3 +20,5 @@ Meditations – Marcus Aurelius	Stoicism and self-control
 For your self-improvement journey, I would particularly recommend starting with Atomic Habits → The Laws of Human Nature → Meditations → Deep Work.
 
 You can search for legally free copies, previews, or library editions through the sources above. I can also help you find free legal PDFs/ebooks of 20 self-improvement books about psychology, discipline, social skills, mindset, and philosophy.
+
+You can buy these books later when you can afford them

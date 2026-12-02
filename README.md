@@ -1,9 +1,9 @@
 📚 Free PDF / Ebook sources
-- Project Gutenberg — Free public-domain books on philosophy, psychology, and personal development.
-- Internet Archive — Borrow and read books digitally, including older self-help books.
-- Open Library — Digital book lending and reading.
-- Standard Ebooks — High-quality free ebooks, mostly public-domain classics.
-- PDF Drive — Searchable book collection; check copyright and download safety.
+ Project Gutenberg — Free public-domain books on philosophy, psychology, and personal development.
+ Internet Archive — Borrow and read books digitally, including older self-help books.
+ Open Library — Digital book lending and reading.
+ Standard Ebooks — High-quality free ebooks, mostly public-domain classics.
+ PDF Drive — Searchable book collection; check copyright and download safety.
   Recommended self-improvement books
 Book	Main lesson
 Atomic Habits – James Clear	Building habits and changing behaviour
